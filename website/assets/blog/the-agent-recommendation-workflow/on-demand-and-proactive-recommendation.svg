@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1476" height="324" viewBox="0 0 1476 324" role="img" aria-labelledby="title desc">
+  <title id="title">On-demand and proactive recommendation</title>
+  <desc id="desc">An explicit request goes directly to context retrieval. An inferred need first passes a usefulness check. Both paths retrieve relevant history before the search tool recalls candidates over one or more turns. The LLM ranks three options. The upper arc shows the assistant presenting and explaining the options to the user. The lower arc shows the user asking a question or responding.</desc>
+  <defs>
+    <style>
+      text { font-family: "Helvetica Neue", Helvetica, Arial, sans-serif; fill: #193b34; }
+      .section { font-size: 22px; font-weight: 600; }
+      .heading { font-size: 19px; font-weight: 600; }
+      .body { font-size: 16px; fill: #354f47; }
+      .edge, .loop { fill: none; stroke: #547367; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+      .loop { stroke: #30715d; }
+      .option { fill: #fcfbf6; stroke: #c6d0c5; }
+      .answer { font-size: 17px; font-weight: 500; text-anchor: middle; font-variant-numeric: tabular-nums; }
+      .interaction-label { font-size: 15px; text-anchor: middle; fill: #354f47; }
+    </style>
+  </defs>
+  <rect width="1476" height="324" rx="18" fill="#f7f6f0"/>
+
+  <g class="section">
+    <text x="28" y="42">Initiation</text>
+    <text x="470" y="42">Recommendation workflow</text>
+    <text x="1010" y="42">User interaction</text>
+  </g>
+  <path d="M28 58H425 M470 58H956 M1010 58H1448" stroke="#c6d0c5" stroke-width="1.5"/>
+
+  <!-- An explicit request bypasses the proactive usefulness check. -->
+  <rect x="28" y="86" width="184" height="80" rx="12" fill="#e9eedf"/>
+  <text x="45" y="117" class="heading">On-demand</text>
+  <text x="45" y="143" class="body">User asks for options.</text>
+
+  <rect x="28" y="197" width="184" height="94" rx="12" fill="#e1ece6"/>
+  <text x="45" y="228" class="heading">Proactive</text>
+  <text x="45" y="254" class="body">Infer a possible need</text>
+  <text x="45" y="274" class="body">from context.</text>
+  <path class="edge" d="M213 244H237 M232 240l5 4-5 4"/>
+
+  <rect x="243" y="197" width="182" height="94" rx="12" fill="#eff3eb" stroke="#b9ccbe"/>
+  <text x="259" y="228" class="heading" style="font-size:18px">Usefulness check</text>
+  <text x="259" y="254" class="body">Filter unnecessary</text>
+  <text x="259" y="274" class="body">suggestions.</text>
+
+  <!-- The two paths converge at context retrieval. -->
+  <path class="edge" d="M213 126H436 Q446 126 446 136V234 Q446 244 436 244H426"/>
+  <path class="edge" d="M446 182H464 M459 178l5 4-5 4"/>
+
+  <rect x="470" y="140" width="172" height="84" rx="12" fill="#fcfbf6" stroke="#c6d0c5"/>
+  <text x="486" y="174" class="heading" style="font-size:18px">Context retrieval</text>
+  <text x="486" y="201" class="body">Relevant history</text>
+  <path class="edge" d="M643 182H668 M663 178l5 4-5 4"/>
+
+  <!-- Both ends of this self-loop meet the top border of Recall. -->
+  <rect x="674" y="140" width="124" height="84" rx="12" fill="#deebe5" stroke="#a9c4b7"/>
+  <text x="690" y="174" class="heading">Recall</text>
+  <text x="690" y="201" class="body">Search tool</text>
+  <text x="736" y="85" text-anchor="middle" font-size="13" style="fill:#426859">multi-turn</text>
+  <path class="loop" d="M709 140 A43 25 0 1 1 763 140 M768 134 L763 140 L771 141"/>
+  <path class="edge" d="M799 182H824 M819 178l5 4-5 4"/>
+
+  <rect x="830" y="140" width="126" height="84" rx="12" fill="#275648"/>
+  <text x="845" y="174" class="heading" style="fill:#ffffff">Ranking</text>
+  <text x="845" y="201" class="body" style="fill:#edf5ef">LLM analysis</text>
+
+  <!-- Three ordered recommendations -->
+  <rect x="1007" y="96" width="177" height="172" rx="14" fill="#eff3eb" stroke="#c6d0c5"/>
+  <path class="edge" d="M957 182H1004 M999 178l5 4-5 4"/>
+  <path class="edge" d="M979 182v-47q0-9 9-9h16 M999 122l5 4-5 4"/>
+  <path class="edge" d="M979 182v47q0 9 9 9h16 M999 234l5 4-5 4"/>
+  <g class="option">
+    <rect x="1015" y="105" width="161" height="42" rx="10"/>
+    <rect x="1015" y="161" width="161" height="42" rx="10"/>
+    <rect x="1015" y="217" width="161" height="42" rx="10"/>
+  </g>
+  <g class="answer">
+    <text x="1095.5" y="132">Option 1 · 0.92</text>
+    <text x="1095.5" y="188">Option 2 · 0.81</text>
+    <text x="1095.5" y="244">Option 3 · 0.68</text>
+  </g>
+
+  <rect x="1356" y="143" width="92" height="78" rx="14" fill="#e1ece6" stroke="#a9c4b7"/>
+  <text x="1402" y="189" class="heading" text-anchor="middle">User</text>
+  <path class="edge" d="M1186 161 Q1270 133 1353 161 M1344 162 L1353 161 L1347 155"/>
+  <path class="edge" d="M1353 203 Q1270 231 1187 203 M1196 202 L1187 203 L1193 209"/>
+  <text class="interaction-label" x="1270" y="136">Present &amp; explain</text>
+  <text class="interaction-label" x="1270" y="238">Ask or respond</text>
+</svg>
